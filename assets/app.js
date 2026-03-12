@@ -55,7 +55,7 @@ function initTheme() {
 
 function parseTerms(value) {
     return value
-        .split(/[\n,\s]+/g)
+        .split(/\r?\n/g)
         .map(item => item.trim())
         .filter(Boolean);
 }
